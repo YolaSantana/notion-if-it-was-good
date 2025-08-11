@@ -1,0 +1,25 @@
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+bin/
+obj/
+*.exe
+*.dll
+
+# Log files
+*.log
+
+# Temporary files
+*~
+*.swp
+
+# Node.js dependencies
+node_modules/
+
+# Environment variables
+.env
+.venv
+venv
